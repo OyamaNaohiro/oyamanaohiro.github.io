@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>格ゲーメモ プライバシーポリシー</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1a1c20;--muted:#6b7280;--line:#d9dce1;--accent:#c2410c}
+@media (prefers-color-scheme:dark){:root{--bg:#121417;--fg:#e8eaed;--muted:#9aa0a6;--line:#30343a;--accent:#fb923c}}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN",sans-serif;line-height:1.75}
+main{max-width:720px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:1.5rem;line-height:1.4}h2{font-size:1.2rem;margin-top:2em;border-bottom:1px solid var(--line);padding-bottom:4px}h3{font-size:1.05rem;margin-top:1.5em}
+a{color:var(--accent)}code{font-size:.9em}
+table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+footer{margin-top:48px;color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<main>
+<h1>格ゲーメモ プライバシーポリシー</h1>
+<p>制定日：2026年12月5日<br>
+最終改定日：2026年12月5日</p>
+<p>Naohiro Oyama（以下「提供者」）は、iPhone 向けアプリ「格ゲーメモ」（以下「本アプリ」）における情報の扱いを、次のとおり定めます。</p>
+<h2>1. 提供者が集める情報</h2>
+<p>提供者は、本アプリを通じて利用者の情報を集めません。</p>
+<ul><li>本アプリには、アカウントの登録もログインもありません。</li><li>提供者は、利用者の情報を受け取るサーバーを持っていません。</li><li>本アプリには、利用状況の分析や不具合の報告のためのツールを組み込んでいません。</li></ul>
+<p>ただし、本アプリが表示する広告のために、広告の仕組み（Google の SDK）が端末から Google に情報を送ります。第5節で説明します。</p>
+<h2>2. 端末の中に保存する情報</h2>
+<p>本アプリで作ったデータは、利用者の iPhone の中に保存します。</p>
+<ul><li>保存するデータ：コンボ、セットプレイ、キャラ対策、確定反撃、メモ、コンボのカスタム項目、アプリの設定</li><li>本アプリが、これらのデータを自動で外部に送ることはありません。提供者が受け取ることもありません。</li><li>利用者が共有やバックアップの操作をしたときだけ、選んだデータがファイルや QR コードとして、利用者が選んだ共有先に渡ります（第4節）。</li><li>データの更新や復元の前に、万一に備えてデータの複製を端末の中に作ることがあります。この複製も端末の外には送りません。</li><li>技の一覧とフレームデータは、本アプリに含めて配布しているデータです。表示のための通信はしません。</li></ul>
+<h2>3. カメラ</h2>
+<p>カメラは、共有の QR コードを読み取るときだけ使います。</p>
+<ul><li>使うのは、利用者が「QR を読む」を選び、カメラの利用を許可したときだけです。</li><li>読み取るのは QR コードの内容だけです。カメラの映像や画像を保存することも、外部に送ることもありません。</li><li>許可は、iPhone の「設定」でいつでも変えられます。</li></ul>
+<h2>4. 共有とバックアップ（利用者が操作したときだけ）</h2>
+<h3>4.1 ファイルでの共有</h3>
+<p>利用者が「共有」の操作をしたときに、選んだ攻略データを共有のファイル（拡張子 <code>.fgshare</code>）にして、iPhone の共有の画面に渡します。</p>
+<ul><li>送り先（メッセージ、AirDrop、「ファイル」など）は利用者が選びます。送ったあとの扱いは、送り先のサービスの決まりに従います。</li><li>共有のために、本アプリの一時的な保存場所（キャッシュ）にファイルを作ります。共有の画面の操作が終わったら、本アプリはこのファイルを消します。消せなかった場合は、キャッシュに残ることがあります。</li></ul>
+<h3>4.2 QR コードでの共有</h3>
+<p>利用者が選んだ攻略データを、QR コードとして画面に表示します。</p>
+<ul><li>相手の端末のカメラで読み取ってもらう方法で、通信はしません。</li></ul>
+<h3>4.3 受け取り</h3>
+<p>受け取ったファイルや QR コードの内容は、画面で中身を確かめてから取り込みます。</p>
+<ul><li>取り込むかどうかは、利用者が選びます。</li><li>読み込むために本アプリの中に写したファイルは、読み込んだあとに消します。</li></ul>
+<h3>4.4 バックアップ</h3>
+<p>利用者が「バックアップを書き出す」を選んだときに、端末の中の攻略データを1つのファイル（JSON 形式）にして、iPhone の共有の画面に渡します。</p>
+<ul><li>保存先（「ファイル」、iCloud Drive など）は利用者が選びます。</li><li>保存したファイルの扱いは、保存先のサービスの決まりに従います。</li><li>書き出しのために、本アプリのキャッシュにファイルを作ります。共有の画面の操作が終わったら、本アプリはこのファイルを消します。消せなかった場合は、キャッシュに残ることがあります。</li></ul>
+<h2>5. 広告と、外部に送られる情報</h2>
+<p>本アプリは、無料で提供するために、一覧の画面に広告を表示します。広告の配信には、Google LLC の「Google Mobile Ads SDK」（AdMob）を使います。</p>
+<p>この SDK は、広告の配信などのために、利用者の端末から Google に次の情報を送ります。本アプリ自身が、これらの情報を受け取ることはありません。</p>
+<table><thead><tr><th>送信される情報</th><th>主な利用目的</th></tr></thead><tbody><tr><td>端末の識別子（広告の識別子（IDFA）。追跡を許可した場合だけ。アプリや開発者ごとの識別子）</td><td>広告の配信、広告の効果の測定・分析</td></tr><tr><td>広告に関する情報（表示された広告、広告の操作）</td><td>広告の配信、広告の効果の測定・分析</td></tr><tr><td>おおよその位置（IP アドレスから推定するもの）</td><td>広告の配信</td></tr><tr><td>アプリの中の操作の情報（アプリの起動、広告の表示・タップなど）</td><td>広告の配信の改善</td></tr><tr><td>アプリの動作の情報（起動にかかる時間など）、不具合の記録</td><td>SDK の不具合の調査・改善、広告の配信、分析</td></tr></tbody></table>
+<ul><li>送信先：Google LLC</li><li>Google による情報の利用：<ul><li><a href="https://policies.google.com/technologies/partner-sites?hl=ja">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a></li><li><a href="https://policies.google.com/privacy?hl=ja">Google プライバシーポリシー</a></li></ul></li></ul>
+<h3>5.1 追跡の許可（App Tracking Transparency）と広告の扱い</h3>
+<p>本アプリは、初めて起動したときに、他社のアプリや Web サイトをまたいだ追跡（トラッキング）を許可するかを、iPhone の画面で尋ねます。</p>
+<ul><li><strong>許可した場合</strong><ul><li>広告 SDK が IDFA を利用し、パーソナライズ広告が配信される場合があります。</li></ul></li><li><strong>許可しない場合</strong>（iPhone の設定で追跡の要求が制限されている場合を含む）<ul><li>本アプリは、非パーソナライズ広告をリクエストします。</li><li>広告の識別子（IDFA）は使われません（iOS は、追跡を許可しないアプリに IDFA を渡しません）。第5節の表のそのほかの情報は、広告の配信や効果の測定のために送られる場合があります。</li></ul></li><li><strong>選択と本アプリの機能</strong><ul><li>許可するかどうかで、本アプリの機能は変わりません。どちらを選んでも、すべての機能を使えます。</li></ul></li><li><strong>選択の変え方</strong><ul><li>iPhone の「設定」→「プライバシーとセキュリティ」→「トラッキング」で、いつでも変えられます。</li><li>許可を取り消すと、本アプリに戻ったときから、非パーソナライズ広告をリクエストします。許可していたときに読み込んだ広告は、そのときに取り下げます。</li></ul></li><li>Google の広告のパーソナライズの設定は、<a href="https://support.google.com/My-Ad-Center-Help/answer/12155656?hl=ja">マイ アド センター</a>でも変えられます。</li></ul>
+<h2>6. 情報の消し方</h2>
+<ul><li>端末の中の攻略データは、本アプリを iPhone から削除すると消えます。</li><li>書き出したバックアップや共有のファイルは、利用者が保存した場所から消してください。</li><li>追跡の許可は、iPhone の設定でいつでも取り消せます（第5.1節）。</li><li>本アプリのキャッシュに残った一時的なファイルも、本アプリを削除すると消えます。</li></ul>
+<h2>7. このポリシーの変更</h2>
+<p>広告の仕組みや本アプリの機能が変わり、情報の扱いが変わるときは、このページを改定し、最終改定日を更新します。</p>
+<h2>8. お問い合わせ</h2>
+<p>本アプリのプライバシーに関するお問い合わせは、次の窓口で受け付けます。</p>
+<p>メール：<a href="mailto:kakuge.memo@gmail.com">kakuge.memo@gmail.com</a></p>
+<footer>格ゲーメモ ・ <a href="../../kakuge-memo/support/">サポート</a> ・ <a href="../../kakuge-memo/privacy/">プライバシーポリシー</a></footer>
+</main>
+</body>
+</html>
